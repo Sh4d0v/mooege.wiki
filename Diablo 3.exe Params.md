@@ -1,16 +1,16 @@
 **"F:\Diablo III Beta\Diablo III.exe" -launch -auroraaddress 127.0.0.1:1345**
 
-<dajmon> client parameters:
-<dajmon> -auroraadress
-<dajmon> -vetsion
-<dajmon> -w
-<dajmon> -version*
-<dajmon> -launch
-<dajmon> -battlenetaddress
-<dajmon> -battlenetmatchmakingaddress
-<dajmon> -test
-<dajmon> -perftestfilter
-<dajmon> -perftestwaittime
-<dajmon> -perftestsampletime
-<dajmon> -perftestdumpfreq
-<dajmon> -perftestformat
+_client parameters:_
+* -auroraadress
+* -vetsion
+* -w
+* -version*
+* -launch
+* -battlenetaddress
+* -battlenetmatchmakingaddress
+* -test
+* -perftestfilter
+* -perftestwaittime
+* -perftestsampletime
+* -perftestdumpfreq
+* -perftestformat
