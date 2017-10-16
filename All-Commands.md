@@ -1,9 +1,13 @@
 Console Commands
 
 **!help [command]** - short description of syntax and result
+
 **!commands** - returns a list of all commands
+
 **!lookup [actor|monster|power|world|scene] <pattern>** - Searches in SNO database
+
 **!account [show|add|delete|setpassword]** - Provides account managment commands
+
 **!account add <email@> <password> <battletag> <owner|admin|gm|user>** - Set user-levels for players
 **!services [client]** - List moonet services provided by the server
 **!rpcobject** - Lists rpc-objects
