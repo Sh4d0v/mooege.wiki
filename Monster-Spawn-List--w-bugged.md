@@ -1,14 +1,25 @@
 **SPAWN BUG:**
+
 177365 Gatekeeper     -     Game crashes
+
 176907 Skeletal Guardian    -     Game crashes
+
 166452 Khazra Totema    -     Game crashes
+
 153773 Tortured Soul     -     Nothing spawns
+
 153770 Dark Cultist     -     Nothing spawns
+
 153019 Ferryman    -     Game crashes
+
 128895 Wandering Tinker   -   Nothing spawns
+
 122305 Gargantuan    -     Game crashes
+
 111456 Prisoner's Remains   -    Nothing spawns
+
 106584 Wickerman    -    Game crashes
+
 
 362 Entangling Roots
 368 Winged Molok
