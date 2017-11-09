@@ -7,6 +7,7 @@
 * [Class Skills](https://github.com/Sh4d0v/mooege/wiki/Class-Skill-IDs)
 * [Conversations](https://github.com/Sh4d0v/mooege/wiki/Conversation-List)
 * [Effects](https://github.com/Sh4d0v/mooege/wiki/Effects)
+* [Powers](https://github.com/Sh4d0v/mooege/wiki/Powers)
 
 **GM:**
 * [Game Commands](https://github.com/Sh4d0v/mooege/wiki/All-Commands)
