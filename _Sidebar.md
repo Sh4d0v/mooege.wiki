@@ -10,4 +10,5 @@
 
 **Other:**
 * [Diablo3.exe params](https://github.com/Sh4d0v/mooege/wiki/Diablo-3.exe-Params)
+* [List of Patches](https://github.com/Sh4d0v/mooege/wiki/List-of-Patches)
 * [#discord](https://discord.gg/ES7G8VV)
