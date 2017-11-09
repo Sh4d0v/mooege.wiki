@@ -6,7 +6,7 @@
 * [Class Skill IDs](https://github.com/Sh4d0v/mooege/wiki/Class-Skill-IDs)
 
 **GM:**
-* [Game Commands](#)
+* [Game Commands](https://github.com/Sh4d0v/mooege/wiki/All-Commands)
 
 **Other:**
 * [Diablo3.exe params](https://github.com/Sh4d0v/mooege/wiki/Diablo-3.exe-Params)
