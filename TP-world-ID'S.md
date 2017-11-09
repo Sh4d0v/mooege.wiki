@@ -74,6 +74,6 @@
 
 *199388 trOut_Wilderness_CorpseHouse.wrl
 
-* 223474 utility_server_world.wrl
+*223474 utility_server_world.wrl
 
 _* - already named_
