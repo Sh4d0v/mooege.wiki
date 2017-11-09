@@ -592,8 +592,9 @@ eb16	60182	FarmAmbushFlyerFarmer_MidPoint.cnv
 13ae1	80609	trOut_Wilderness_Event_PuppyLove_End.cnv
 13adf	80607	trOut_Wilderness_Event_PuppyLove_Start.cnv
 2ec17	191511	WebGuy_InHighlands.cnv
-________________________________________
-________________________________________
+
+***
+
 Conversation List
 2b5f3	177651	A1_CaravanLeader_ActChange.cnl
 26b31	158513	A1_Cath04_Vengeance_E_Traveller.cnl
@@ -657,6 +658,11 @@ eb29	60201	FarmAmbushFlyerFarmer_Greet.cnl
 1386c	79980	TristramWestGateGuard.cnl
 13b00	80640	trOut_Wilderness_Event_PuppyLove_Success.cnl
 2ec2e	191534	WebGuy_InHighlands.cnl
+
+
+***
+
+
 Conversation Fields For Everything!
 97067 -> 158748
 http://pastebin.com/YpT4U4uC
