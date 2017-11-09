@@ -6,8 +6,7 @@
 * [Monsters](https://github.com/Sh4d0v/mooege/wiki/Monster-Spawn-List---bugged)
 * [Class Skills](https://github.com/Sh4d0v/mooege/wiki/Class-Skill-IDs)
 * [Conversations](https://github.com/Sh4d0v/mooege/wiki/Conversation-List)
-* [Effects](#)
-
+* [Effects](https://github.com/Sh4d0v/mooege/wiki/Effects)
 
 **GM:**
 * [Game Commands](https://github.com/Sh4d0v/mooege/wiki/All-Commands)
