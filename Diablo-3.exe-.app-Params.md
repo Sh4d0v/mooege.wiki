@@ -4,17 +4,34 @@ For MacOS:
 **cd /Applications/Diablo\ III\ Beta/Diablo\ III.app/Contents/MacOS**
 **./Diablo\ III -launch -auroraaddress localhost:1345**
 
-_client parameters:_
-* -auroraadress
-* -vetsion
+**_client parameters:_**
+* -version
+* -ignoreversioncheck
+* -playergroups
+* -difficultylevels
 * -w
-* -version*
 * -launch
+* -locale
 * -battlenetaddress
 * -battlenetmatchmakingaddress
+* -battlenetaccount
+* -battlenetpassword
+* -autologin
 * -test
 * -perftestfilter
 * -perftestwaittime
 * -perftestsampletime
 * -perftestdumpfreq
 * -perftestformat
+* -blizzcon
+* -blizzconpvp
+* -blizzcondrop
+* -joingamename
+* -jointeam
+* -gametimelimit
+* -uid
+* -agenttype
+* -3dv
+* -highdpicursor
+* -nofpslimit
+* -overridelogfolder
